@@ -1,0 +1,22 @@
+{
+  "id": "talemix-guide-video",
+  "name": "TaleMix Demo · Color Bars",
+  "author": "TaleMix",
+  "host": "http://127.0.0.1:8000",
+  "contentType": "video",
+  "enabled": true,
+  "enableSearch": true,
+  "searchUrl": "http://127.0.0.1:8000/fixtures/video/catalog.html?q=$keyword",
+  "searchList": ".entry",
+  "searchName": "a@text",
+  "searchResult": "a@href",
+  "enableDiscover": true,
+  "discoverUrl": "Demo::All::http://127.0.0.1:8000/fixtures/video/catalog.html",
+  "discoverList": ".entry",
+  "discoverName": "a@text",
+  "discoverResult": "a@href",
+  "chapterList": ".chapter",
+  "chapterName": "a@text",
+  "chapterResult": "a@href",
+  "contentItems": "video@src"
+}
