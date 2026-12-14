@@ -45,6 +45,14 @@ for locale in LANGUAGES:
     assert all(f"../../{tag}/rules/README.md" in manual_index for tag in LANGUAGES)
     assert all(f"]({name}" in manual_index for name in numbered_chapters)
     check_links(home, text)
+    supplement = (ROOT / "locales" / "readme" / locale / "content.md").read_text(encoding="utf-8")
+    headings = re.findall(r"^#{2,3} .+$", supplement, re.M)
+    assert len(headings) == 11 and all(heading in text.splitlines() for heading in headings), locale
+    assert "rule_example/rule_ads.json)" in text and "writing-talemix-rules/SKILL.md)" in text, locale
+    assert all(f"/rules/{name})" in text for name in numbered_chapters), locale
+    if locale == "ar":
+        assert text.startswith('<div lang="ar" dir="rtl">')
+        assert text.count('<div dir="ltr">') == len(fenced_blocks(text))
     assert {p.name for p in (directory / "rules").glob("*.md")} == chapter_names
     for name, reference in source_text.items():
         chapter = directory / "rules" / name
@@ -66,6 +74,7 @@ expected_screenshots = {
 }
 for readme in [ROOT / "README.md", *(ROOT / "docs" / locale / "README.md" for locale in LANGUAGES)]:
     text = readme.read_text(encoding="utf-8")
+    check_links(readme, text)
     images = re.findall(r'<img src="([^"]+)"', text)
     assert len(images) == 9
     assert {link.rsplit("/", 1)[-1] for link in images} == expected_screenshots

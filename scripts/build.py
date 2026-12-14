@@ -4,6 +4,7 @@ import argparse
 from html import escape
 import json
 from pathlib import Path
+import re
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -109,41 +110,85 @@ DRAMA_LABELS = dict(zip(LANGUAGES, (
 )))
 
 
+INSTALL_LABELS = dict(zip(LANGUAGES, (
+    "Download and install", "下载安装", "下載與安裝", "ダウンロードとインストール",
+    "다운로드 및 설치", "Descarga e instalación", "Download e instalação",
+    "Unduh dan instal", "डाउनलोड और इंस्टॉल करें", "Tải xuống và cài đặt",
+    "ดาวน์โหลดและติดตั้ง", "Téléchargement et installation", "Загрузка и установка",
+    "Pag-download at pag-install", "Muat turun dan pasang", "التنزيل والتثبيت",
+)))
+
+
 def home(locale, t, prefix, docs, releases):
     links = f'[{t["guide"]}]({docs}{locale}/rules/README.md) · [{t["examples"]}]({prefix}rule_example/all.json)'
     release_lines = "\n".join(
         f'- **{name}** — ' + (f'[{t["download"]}]({url})' if url else t["pending"])
         for name, url in releases.items()
     )
+    content = (ROOT / "locales" / "readme" / locale / "content.md").read_text(encoding="utf-8")
+    sections = [section.strip() for section in re.split(r"(?m)(?=^#{2,3} )", content) if section.strip()]
+    requirements, features, author, workflow, ads, development, ai, prompt, usage, feedback, about = sections
+    ad_label = ads.splitlines()[0].lstrip("# ")
+    skills = f"{prefix}.agents/skills/writing-talemix-rules"
+    chapters = []
+    for chapter in sorted((ROOT / "docs" / locale / "rules").glob("[0-9]*.md")):
+        title = re.search(r"^# (.+)$", chapter.read_text(encoding="utf-8"), re.M).group(1)
+        chapters.append(f"- [{title}]({docs}{locale}/rules/{chapter.name})")
+    chapter_links = "\n".join(chapters)
     return document(locale, "TaleMix", f"""{t['siteIntro']}
 
 {links}
 
 **{t['language']}** · {languages(docs, 'README.md')}
 
-## {t['downloads']}
+## {INSTALL_LABELS[locale]}
 
 {t['installText']}
 
 {release_lines}
 
+{requirements}
+
 {screenshot_section(locale, t, prefix)}
+
+{features}
 
 ## {t['gettingStarted']}
 
 {t['gettingStartedText']}
 
-## {t['authorTitle']}
+{author}
 
-{t['authorText']}
+{workflow}
+
+{ads}
 
 ## {t['examples']}
 
 {t['exampleText']}
 
-{sample_links(t, prefix)}
+{sample_links(t, prefix)} · [{ad_label} JSON]({prefix}rule_example/rule_ads.json)
 
 {t['exampleNote']}
+
+{development}
+
+[{t["guide"]}]({docs}{locale}/rules/README.md)
+
+{chapter_links}
+
+{ai}
+
+- [writing-talemix-rules]({skills}/SKILL.md)
+- [validate_rule.py]({skills}/scripts/validate_rule.py)
+
+{prompt}
+
+{usage}
+
+{feedback}
+
+{about}
 """)
 
 
