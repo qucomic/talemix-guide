@@ -2,7 +2,7 @@
 
 Leia romances e mangá. Assista vídeos. Ouça áudio. TaleMix reúne essas experiências em um aplicativo com fontes que você pode adicionar através de regras.
 
-[Guia de regras](../pt-BR/rules.md) · [Exemplos de regras](../../rule_example/all.json)
+[Guia de regras](../pt-BR/rules/README.md) · [Exemplos de regras](../../rule_example/all.json)
 
 **Idioma** · [English](../en/README.md) · [简体中文](../zh/README.md) · [繁體中文](../zh-Hant/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Español (Latinoamérica)](../es-419/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi-IN/README.md) · [Tiếng Việt](../vi/README.md) · [ไทย](../th/README.md) · [Français](../fr/README.md) · [Русский](../ru/README.md) · [Filipino](../fil/README.md) · [Bahasa Melayu](../ms/README.md) · [العربية](../ar/README.md)
 

@@ -6,19 +6,59 @@ from urllib.parse import urlsplit
 
 from build import KINDS, LANGUAGES, ROOT
 
+def fenced_blocks(text):
+    return re.findall(r"^(```[^\n]*\n.*?^```)[ \t]*$", text, re.M | re.S)
+
+
+def prose(text):
+    return re.sub(r"^```[^\n]*\n.*?^```[ \t]*$", "", text, flags=re.M | re.S)
+
+
+def content_line_count(text):
+    wrappers = {'<div lang="ar" dir="rtl">', '<div dir="ltr">', '</div>'}
+    return sum(bool(line.strip()) and line.strip() not in wrappers for line in text.splitlines())
+
+
+def check_links(path, text):
+    for link in re.findall(r"\]\(([^ )]+)\)", text):
+        url = urlsplit(link)
+        if url.scheme or url.netloc:
+            continue
+        target = (path.parent / url.path) if url.path else path
+        assert target.is_file(), (path, link)
+        if url.fragment:
+            assert f'<a name="{url.fragment}"></a>' in target.read_text(encoding="utf-8"), (path, link)
+
+
+manual_root = ROOT / "docs" / "zh" / "rules"
+chapter_names = {path.name for path in manual_root.glob("*.md")}
+assert len(chapter_names) == 12
+numbered_chapters = chapter_names - {"README.md"}
+source_text = {name: (manual_root / name).read_text(encoding="utf-8") for name in chapter_names}
 for locale in LANGUAGES:
-    for name in ("README.md", "rules.md"):
-        path = ROOT / "docs" / locale / name
-        text = path.read_text(encoding="utf-8")
-        for tag in LANGUAGES:
-            assert f"../{tag}/{name}" in text, (locale, name, tag)
+    directory = ROOT / "docs" / locale
+    home = directory / "README.md"
+    text = home.read_text(encoding="utf-8")
+    assert "(../" + locale + "/rules/README.md)" in text
+    assert all(f"../{tag}/README.md" in text for tag in LANGUAGES)
+    manual_index = (directory / "rules" / "README.md").read_text(encoding="utf-8")
+    assert all(f"../../{tag}/rules/README.md" in manual_index for tag in LANGUAGES)
+    assert all(f"]({name}" in manual_index for name in numbered_chapters)
+    check_links(home, text)
+    assert {p.name for p in (directory / "rules").glob("*.md")} == chapter_names
+    for name, reference in source_text.items():
+        chapter = directory / "rules" / name
+        localized = chapter.read_text(encoding="utf-8")
+        assert fenced_blocks(localized) == fenced_blocks(reference), (locale, name, "code blocks")
+        baseline_prose, localized_prose = prose(reference), prose(localized)
+        assert content_line_count(localized_prose) == content_line_count(baseline_prose), (locale, name, "prose lines")
+        assert re.findall(r"^(#+) ", baseline_prose, re.M) == re.findall(r"^(#+) ", localized_prose, re.M), (locale, name, "headings")
+        assert sorted(re.findall(r"(?<!`)`([^`\n]+)`(?!`)", baseline_prose)) == sorted(re.findall(r"(?<!`)`([^`\n]+)`(?!`)", localized_prose)), (locale, name, "inline code")
+        assert len(re.findall(r"^\|", baseline_prose, re.M)) == len(re.findall(r"^\|", localized_prose, re.M)), (locale, name, "table rows")
         if locale == "ar":
-            assert text.startswith('<div lang="ar" dir="rtl">')
-            if name == "rules.md":
-                assert '<pre dir="ltr">' in text
-        for link in re.findall(r"\]\(([^ )]+)\)", text):
-            if not urlsplit(link).scheme:
-                assert (path.parent / link).is_file(), link
+            assert localized.startswith('<div lang="ar" dir="rtl">')
+            assert localized.count('<div dir="ltr">') == len(fenced_blocks(localized))
+        check_links(chapter, localized_prose)
 
 expected_screenshots = {
     "home.png", "search.png", "shorts.png", "history.png", "classify.png",
@@ -39,4 +79,5 @@ for rule in rules:
     fixture = ROOT / "fixtures" / rule["contentType"]
     assert all((fixture / name).is_file() for name in ("catalog.html", "detail.html", "chapter.html"))
     assert rule == json.loads((folder / f'{rule["contentType"]}.json').read_text(encoding="utf-8"))
-print(f"Verified {len(LANGUAGES)} localized README and guide pairs and {len(rules)} example rules.")
+block_count = sum(len(fenced_blocks(text)) for text in source_text.values())
+print(f"Verified {len(LANGUAGES)} languages, {len(chapter_names)} manual files and {block_count} matching code blocks per language, and {len(rules)} example rules.")

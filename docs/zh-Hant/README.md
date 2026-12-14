@@ -2,7 +2,7 @@
 
 用 TaleMix 閱讀小說和漫畫、觀看影片、收聽音訊。匯入規則即可新增內容來源。
 
-[規則手冊](../zh-Hant/rules.md) · [規則例項](../../rule_example/all.json)
+[規則手冊](../zh-Hant/rules/README.md) · [規則例項](../../rule_example/all.json)
 
 **語言** · [English](../en/README.md) · [简体中文](../zh/README.md) · [繁體中文](../zh-Hant/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Español (Latinoamérica)](../es-419/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi-IN/README.md) · [Tiếng Việt](../vi/README.md) · [ไทย](../th/README.md) · [Français](../fr/README.md) · [Русский](../ru/README.md) · [Filipino](../fil/README.md) · [Bahasa Melayu](../ms/README.md) · [العربية](../ar/README.md)
 

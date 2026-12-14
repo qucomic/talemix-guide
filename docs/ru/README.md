@@ -2,7 +2,7 @@
 
 Читайте романы и мангу. Смотрите видео. Слушайте аудио. TaleMix объединяет эти впечатления в одном приложении с источниками, которые вы можете добавить с помощью правил.
 
-[Руководство по правилам](../ru/rules.md) · [Примеры правил](../../rule_example/all.json)
+[Руководство по правилам](../ru/rules/README.md) · [Примеры правил](../../rule_example/all.json)
 
 **Язык** · [English](../en/README.md) · [简体中文](../zh/README.md) · [繁體中文](../zh-Hant/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Español (Latinoamérica)](../es-419/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi-IN/README.md) · [Tiếng Việt](../vi/README.md) · [ไทย](../th/README.md) · [Français](../fr/README.md) · [Русский](../ru/README.md) · [Filipino](../fil/README.md) · [Bahasa Melayu](../ms/README.md) · [العربية](../ar/README.md)
 

@@ -2,7 +2,7 @@
 
 TaleMix에서 소설과 만화를 읽고, 동영상을 보고, 오디오를 들을 수 있습니다. 규칙을 가져와 콘텐츠 소스를 추가하세요.
 
-[규칙 안내서](../ko/rules.md) · [규칙 예제](../../rule_example/all.json)
+[규칙 안내서](../ko/rules/README.md) · [규칙 예제](../../rule_example/all.json)
 
 **언어** · [English](../en/README.md) · [简体中文](../zh/README.md) · [繁體中文](../zh-Hant/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Español (Latinoamérica)](../es-419/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi-IN/README.md) · [Tiếng Việt](../vi/README.md) · [ไทย](../th/README.md) · [Français](../fr/README.md) · [Русский](../ru/README.md) · [Filipino](../fil/README.md) · [Bahasa Melayu](../ms/README.md) · [العربية](../ar/README.md)
 

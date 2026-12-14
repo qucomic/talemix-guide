@@ -2,7 +2,7 @@
 
 小説・マンガを読み、動画を視聴し、音声を聴く。TaleMix ではルールを使ってコンテンツの提供元を追加できます。
 
-[ルールガイド](../ja/rules.md) · [ルール例](../../rule_example/all.json)
+[ルールガイド](../ja/rules/README.md) · [ルール例](../../rule_example/all.json)
 
 **言語** · [English](../en/README.md) · [简体中文](../zh/README.md) · [繁體中文](../zh-Hant/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Español (Latinoamérica)](../es-419/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi-IN/README.md) · [Tiếng Việt](../vi/README.md) · [ไทย](../th/README.md) · [Français](../fr/README.md) · [Русский](../ru/README.md) · [Filipino](../fil/README.md) · [Bahasa Melayu](../ms/README.md) · [العربية](../ar/README.md)
 

@@ -2,7 +2,7 @@
 
 उपन्यास और मांगा पढ़ें। वीडियो देखें। ऑडियो सुनें। TaleMix इन अनुभवों को एक ऐप में लाता है जिसमें आप नियमों के माध्यम से जोड़ सकते हैं।
 
-[नियम गाइड](../hi-IN/rules.md) · [नियम उदाहरण](../../rule_example/all.json)
+[नियम गाइड](../hi-IN/rules/README.md) · [नियम उदाहरण](../../rule_example/all.json)
 
 **भाषा** · [English](../en/README.md) · [简体中文](../zh/README.md) · [繁體中文](../zh-Hant/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Español (Latinoamérica)](../es-419/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi-IN/README.md) · [Tiếng Việt](../vi/README.md) · [ไทย](../th/README.md) · [Français](../fr/README.md) · [Русский](../ru/README.md) · [Filipino](../fil/README.md) · [Bahasa Melayu](../ms/README.md) · [العربية](../ar/README.md)
 

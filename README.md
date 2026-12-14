@@ -2,7 +2,7 @@
 
 Read novels and manga. Watch videos. Listen to audio. TaleMix brings these experiences together in one app with sources you can add through rules.
 
-[Rule guide](docs/en/rules.md) · [Rule examples](rule_example/all.json)
+[Rule guide](docs/en/rules/README.md) · [Rule examples](rule_example/all.json)
 
 **Language** · [English](docs/en/README.md) · [简体中文](docs/zh/README.md) · [繁體中文](docs/zh-Hant/README.md) · [日本語](docs/ja/README.md) · [한국어](docs/ko/README.md) · [Español (Latinoamérica)](docs/es-419/README.md) · [Português (Brasil)](docs/pt-BR/README.md) · [Bahasa Indonesia](docs/id/README.md) · [हिन्दी](docs/hi-IN/README.md) · [Tiếng Việt](docs/vi/README.md) · [ไทย](docs/th/README.md) · [Français](docs/fr/README.md) · [Русский](docs/ru/README.md) · [Filipino](docs/fil/README.md) · [Bahasa Melayu](docs/ms/README.md) · [العربية](docs/ar/README.md)
 

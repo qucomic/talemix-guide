@@ -15,19 +15,6 @@ LANGUAGES = {
     "vi": "Tiếng Việt", "th": "ไทย", "fr": "Français", "ru": "Русский",
     "fil": "Filipino", "ms": "Bahasa Melayu", "ar": "العربية",
 }
-SECTIONS = {
-    "start": (2, ()),
-    "fields": (3, ("id · name · host · contentType", "searchList → searchName + searchResult", "discoverList → discoverName + discoverResult", "chapterList → chapterName + chapterResult", "contentItems")),
-    "request": (2, ('"searchUrl": "/search?q=$keyword&page=$page"', 'category::all::/catalog')),
-    "selectors": (2, (".item", ".title@text", "a@href", "img@src", "$.items[*]")),
-    "javascript": (2, ("loadJs", ".title@text@js:String(result).trim()")),
-    "pagination": (2, ("searchNextUrl · discoverNextUrl", "chapterNextUrl · contentNextUrl")),
-    "media": (3, ('"contentType": "novel" | "manga" | "video" | "audio"', '"itemOpenMode": "directContent"', '{ "url": "/page.png", "headers": {} }')),
-    "auth": (2, ("auth.version", "auth.entries", "auth.inject")),
-    "backup": (1, ("backupHosts",)),
-    "drama": (1, ("recommendUrl", "recommendFeed")),
-    "troubleshooting": (3, ()),
-}
 KINDS = {"novel": "The Lantern", "manga": "Paper Moon", "video": "Color Bars", "audio": "Studio Tone"}
 
 
@@ -123,7 +110,7 @@ DRAMA_LABELS = dict(zip(LANGUAGES, (
 
 
 def home(locale, t, prefix, docs, releases):
-    links = f'[{t["guide"]}]({docs}{locale}/rules.md) · [{t["examples"]}]({prefix}rule_example/all.json)'
+    links = f'[{t["guide"]}]({docs}{locale}/rules/README.md) · [{t["examples"]}]({prefix}rule_example/all.json)'
     release_lines = "\n".join(
         f'- **{name}** — ' + (f'[{t["download"]}]({url})' if url else t["pending"])
         for name, url in releases.items()
@@ -155,32 +142,6 @@ def home(locale, t, prefix, docs, releases):
 {t['exampleText']}
 
 {sample_links(t, prefix)}
-
-{t['exampleNote']}
-""")
-
-
-def guide(locale, t):
-    entries = []
-    for slug, (count, snippets) in SECTIONS.items():
-        paragraphs = "\n\n".join(t[f"{slug}{i}"] for i in range(1, count + 1))
-        if snippets:
-            code = "\n".join(snippets)
-            block = f'<pre dir="ltr"><code>{escape(code)}</code></pre>' if locale == "ar" else f"```text\n{code}\n```"
-            paragraphs += f"\n\n{block}"
-        entries.append(f"## {t[f'{slug}Title']}\n\n{paragraphs}")
-    sections = "\n\n".join(entries)
-    return document(locale, t["guide"], f"""[{t['home']}](README.md) · **{t['language']}** · {languages('../', 'rules.md')}
-
-{t['manualIntro']}
-
-{sections}
-
-## {t['sampleTitle']}
-
-{t['sampleIntro']}
-
-{sample_links(t, '../../')}
 
 {t['exampleNote']}
 """)
@@ -239,7 +200,13 @@ def main():
             raise ValueError(f"Invalid catalog: {locale}")
         docs = ROOT / "docs" / locale
         write(docs / "README.md", home(locale, messages, "../../", "../", releases))
-        write(docs / "rules.md", guide(locale, messages))
+        guide_path = docs / "rules" / "README.md"
+        if not guide_path.is_file():
+            raise ValueError(f"Missing translated rule manual: {locale}")
+        write(docs / "rules.md", document(
+            locale, messages["guide"],
+            f'[{messages["guide"]}](rules/README.md) · [{messages["home"]}](README.md)',
+        ))
         if locale == "en":
             root_home = home(locale, messages, "", "docs/", releases)
             write(ROOT / "README.md", root_home + "\n[Maintainer notes](MAINTAINING.md)\n")
