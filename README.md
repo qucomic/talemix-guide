@@ -1,47 +1,32 @@
 # TaleMix
 
-TaleMix is a rule-driven app for novels, manga, video, and audio. This repository contains its international release pages, rule guide, and original demo sources.
+Read novels and manga. Watch videos. Listen to audio. TaleMix brings these experiences together in one app with sources you can add through rules.
 
-- [Release homepage](site/index.html)
-- [English rule guide](site/en/rules.html)
-- [简体中文规则手册](site/zh/rules.html)
-- [Combined example bundle](site/examples/all.json)
+[Rule guide](docs/en/rules.md) · [Rule examples](rule_example/all.json)
 
-The language menu is available on every homepage and guide. It includes English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Latin American Spanish, Brazilian Portuguese, Indonesian, Hindi, Vietnamese, Thai, French, Russian, Filipino, Malay, and Arabic. Arabic pages use RTL layout and keep code samples LTR.
+**Language** · [English](docs/en/README.md) · [简体中文](docs/zh/README.md) · [繁體中文](docs/zh-Hant/README.md) · [日本語](docs/ja/README.md) · [한국어](docs/ko/README.md) · [Español (Latinoamérica)](docs/es-419/README.md) · [Português (Brasil)](docs/pt-BR/README.md) · [Bahasa Indonesia](docs/id/README.md) · [हिन्दी](docs/hi-IN/README.md) · [Tiếng Việt](docs/vi/README.md) · [ไทย](docs/th/README.md) · [Français](docs/fr/README.md) · [Русский](docs/ru/README.md) · [Filipino](docs/fil/README.md) · [Bahasa Melayu](docs/ms/README.md) · [العربية](docs/ar/README.md)
 
-## Preview and verify
+## Downloads
 
-From the repository root, run:
+Choose an available release for your device. Import a rule or subscription to add content sources.
 
-```sh
-python3 scripts/build.py
-python3 scripts/check.py
-python3 -m http.server 8000 --directory site
-```
+- **Android** — Download link pending
+- **iOS** — Download link pending
 
-Open [the local site](http://127.0.0.1:8000/). The sample files generated with the default base URL are for the local server. To use them from a phone, serve the site over an address reachable by that phone and rebuild with the same address. A deployed HTTPS URL avoids mobile platform restrictions on local HTTP.
+## Get started
 
-## Release maintenance
+Open Discover to browse enabled sources, or use Search to find a title. Open Settings to change the interface language or manage rules and subscriptions.
 
-Set the verified Android or iOS download URL in [releases.json](releases.json). A platform whose value is `null` shows a pending status. Build with the final site URL, including any repository path, and deploy the contents of `site/` as static files:
+## Write a source rule
 
-```sh
-python3 scripts/build.py --base-url https://example.org/talemix
-python3 scripts/check.py
-```
+The guide walks through a rule from its first request to the content shown in the reader or player. Try the example bundle to see how the fields fit together.
 
-Update the translation files in [locales](locales/) before rebuilding. Each guide covers import, search and discovery, chapter and content extraction, selectors, scripts, pagination, media, authentication, backup hosts, short-drama recommendations, and troubleshooting. The documents start from a local translation draft with key terminology reviewed.
+## Rule examples
 
-## Example rules
+Download the bundle or an individual JSON file and import it from Rule management. These examples use original demo content with a fixed search result, so you can inspect the full flow without an account.
 
-[Novel](site/examples/novel.json), [manga](site/examples/manga.json), [video](site/examples/video.json), and [audio](site/examples/audio.json) samples use fictional titles and self-contained demo fixtures. The demo search endpoint returns a fixed title for each rule. Import the JSON from TaleMix **Settings → Rule management**, then try search, discovery, and the sample chapter. The examples contain no credentials or third-party feeds.
+[All four examples](rule_example/all.json) · [Novel](rule_example/novel.json) · [Manga](rule_example/manga.json) · [Video](rule_example/video.json) · [Audio](rule_example/audio.json)
 
-To verify against a TaleMix client checkout whose mobile dependencies are already
-resolved, run the optional compatibility check from this repository root:
+The bundled rules target the local demo server. When hosting this site, set the public base URL at build time to generate import files that point to your hosted fixtures.
 
-```sh
-dart --disable-dart-dev --packages=/path/to/client/apps/mobile/.dart_tool/package_config.json scripts/check_rules.dart site
-```
-
-It exercises import, discovery, search, chapters, and content extraction for
-each example using the client’s rule engine and local fixture responses.
+[Maintainer notes](MAINTAINING.md)

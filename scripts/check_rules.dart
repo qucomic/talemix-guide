@@ -3,10 +3,10 @@ import 'dart:io';
 import 'package:ikan_core/ikan_core.dart';
 
 Future<void> main(List<String> args) async {
-  final site = Directory(args.single);
+  final root = Directory(args.single);
   final importer = RuleImportService();
   final rules = importer.importFromJsonText(
-    File('${site.path}/examples/all.json').readAsStringSync(),
+    File('${root.path}/rule_example/all.json').readAsStringSync(),
   );
   if (rules.length != 4) throw StateError('Expected four sample rules.');
 
@@ -14,7 +14,7 @@ Future<void> main(List<String> args) async {
     final uri = Uri.parse(url);
     final segments = uri.pathSegments.skipWhile((part) => part != 'fixtures');
     if (segments.isEmpty) throw StateError('Unexpected request: $url');
-    return File('${site.path}/${segments.join('/')}');
+    return File('${root.path}/${segments.join('/')}');
   }
 
   Future<String> fetch(Rule rule, String url) => fixture(url).readAsString();
@@ -24,7 +24,7 @@ Future<void> main(List<String> args) async {
   final chapters = RuleChapterService(fetcher: fetch);
   for (final rule in rules) {
     final kind = rule.contentType;
-    final file = File('${site.path}/examples/${kind.name}.json');
+    final file = File('${root.path}/rule_example/${kind.name}.json');
     if (importer.importFromJsonText(file.readAsStringSync()).single.id !=
         rule.id) {
       throw StateError('Individual import differs from the bundle: ${rule.id}');
