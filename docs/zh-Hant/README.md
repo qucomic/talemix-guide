@@ -13,6 +13,20 @@
 - **Android** — 下載地址待發布
 - **iOS** — 下載地址待發布
 
+## 專案截圖
+
+| 首頁 | 搜尋 | 短劇 |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="首頁"> | <img src="../../screenshots/search.png" width="200" alt="搜尋"> | <img src="../../screenshots/shorts.png" width="200" alt="短劇"> |
+
+| 歷史 | 分類 | 小說閱讀 |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="歷史"> | <img src="../../screenshots/classify.png" width="200" alt="分類"> | <img src="../../screenshots/read.png" width="200" alt="小說閱讀"> |
+
+| 漫畫閱讀 | 影片播放 | 我的下載 |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="漫畫閱讀"> | <img src="../../screenshots/play.png" width="200" alt="影片播放"> | <img src="../../screenshots/download.png" width="200" alt="我的下載"> |
+
 ## 快速開始
 
 開啟「發現」瀏覽已啟用的來源，或在「搜尋」中查詢作品。進入「設定」可以切換介面語言、管理規則和訂閱。

@@ -13,6 +13,20 @@
 - **Android** — 下载地址待发布
 - **iOS** — 下载地址待发布
 
+## 项目截图
+
+| 首页 | 搜索 | 短剧 |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="首页"> | <img src="../../screenshots/search.png" width="200" alt="搜索"> | <img src="../../screenshots/shorts.png" width="200" alt="短剧"> |
+
+| 历史 | 分类 | 小说阅读 |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="历史"> | <img src="../../screenshots/classify.png" width="200" alt="分类"> | <img src="../../screenshots/read.png" width="200" alt="小说阅读"> |
+
+| 漫画阅读 | 视频播放 | 我的下载 |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="漫画阅读"> | <img src="../../screenshots/play.png" width="200" alt="视频播放"> | <img src="../../screenshots/download.png" width="200" alt="我的下载"> |
+
 ## 快速开始
 
 打开「发现」浏览已启用的来源，或在「搜索」中查找作品。进入「设置」可以切换界面语言、管理规则和订阅。

@@ -19,3 +19,7 @@ To run the optional compatibility check using the client’s actual rule engine:
 ```sh
 dart --disable-dart-dev --packages=/path/to/client/apps/mobile/.dart_tool/package_config.json scripts/check_rules.dart .
 ```
+
+## Screenshots
+
+The nine preview images are copied from the Chinese Ikan repository. Replace the PNG files in [screenshots](screenshots/) using the same filenames to update every translated README.

@@ -13,6 +13,20 @@ Choisissez une version disponible pour votre appareil. Importez une règle ou un
 - **Android** — Lien de téléchargement à venir
 - **iOS** — Lien de téléchargement à venir
 
+## Captures d’écran
+
+| Accueil | Recherche | Séries courtes |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="Accueil"> | <img src="../../screenshots/search.png" width="200" alt="Recherche"> | <img src="../../screenshots/shorts.png" width="200" alt="Séries courtes"> |
+
+| Historique | Catégories | Lecteur de romans |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="Historique"> | <img src="../../screenshots/classify.png" width="200" alt="Catégories"> | <img src="../../screenshots/read.png" width="200" alt="Lecteur de romans"> |
+
+| Lecteur de mangas | Lecteur vidéo | Mes téléchargements |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="Lecteur de mangas"> | <img src="../../screenshots/play.png" width="200" alt="Lecteur vidéo"> | <img src="../../screenshots/download.png" width="200" alt="Mes téléchargements"> |
+
 ## Premiers pas
 
 Ouvrez Découvrir pour parcourir les sources activées, ou utilisez Recherche pour trouver un titre. Ouvrez Paramètres pour modifier le langage de l'interface ou gérer les règles et abonnements.

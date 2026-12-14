@@ -13,6 +13,20 @@
 - **Android** — Ссылка пока недоступна
 - **iOS** — Ссылка пока недоступна
 
+## Скриншоты
+
+| Главная | Поиск | Мини-сериалы |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="Главная"> | <img src="../../screenshots/search.png" width="200" alt="Поиск"> | <img src="../../screenshots/shorts.png" width="200" alt="Мини-сериалы"> |
+
+| История | Категории | Чтение романов |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="История"> | <img src="../../screenshots/classify.png" width="200" alt="Категории"> | <img src="../../screenshots/read.png" width="200" alt="Чтение романов"> |
+
+| Чтение манги | Видеоплеер | Мои загрузки |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="Чтение манги"> | <img src="../../screenshots/play.png" width="200" alt="Видеоплеер"> | <img src="../../screenshots/download.png" width="200" alt="Мои загрузки"> |
+
 ## Начало работы
 
 Open Discover для просмотра включенных источников или использования Search для поиска заголовка. Open Settings для изменения языка интерфейса или управления правилами и подписками.

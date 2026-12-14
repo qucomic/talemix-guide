@@ -20,6 +20,18 @@ for locale in LANGUAGES:
             if not urlsplit(link).scheme:
                 assert (path.parent / link).is_file(), link
 
+expected_screenshots = {
+    "home.png", "search.png", "shorts.png", "history.png", "classify.png",
+    "read.png", "comic_read.png", "play.png", "download.png",
+}
+for readme in [ROOT / "README.md", *(ROOT / "docs" / locale / "README.md" for locale in LANGUAGES)]:
+    text = readme.read_text(encoding="utf-8")
+    images = re.findall(r'<img src="([^"]+)"', text)
+    assert len(images) == 9
+    assert {link.rsplit("/", 1)[-1] for link in images} == expected_screenshots
+    assert all((readme.parent / link).is_file() for link in images)
+
+
 folder = ROOT / "rule_example"
 rules = json.loads((folder / "all.json").read_text(encoding="utf-8"))
 assert {rule["contentType"] for rule in rules} == set(KINDS) and len(rules) == len(KINDS)

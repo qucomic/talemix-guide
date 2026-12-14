@@ -13,6 +13,20 @@ Pilih rilis yang tersedia untuk perangkat Anda. Impor aturan atau langganan untu
 - **Android** — Pautan muat turun belum tersedia
 - **iOS** — Pautan muat turun belum tersedia
 
+## Tangkapan skrin
+
+| Laman utama | Cari | Drama pendek |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="Laman utama"> | <img src="../../screenshots/search.png" width="200" alt="Cari"> | <img src="../../screenshots/shorts.png" width="200" alt="Drama pendek"> |
+
+| Sejarah | Kategori | Pembaca novel |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="Sejarah"> | <img src="../../screenshots/classify.png" width="200" alt="Kategori"> | <img src="../../screenshots/read.png" width="200" alt="Pembaca novel"> |
+
+| Pembaca manga | Pemain video | Muat turun saya |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="Pembaca manga"> | <img src="../../screenshots/play.png" width="200" alt="Pemain video"> | <img src="../../screenshots/download.png" width="200" alt="Muat turun saya"> |
+
 ## Bermula
 
 Open Discover untuk melayari sumber yang diaktifkan, atau gunakan Search untuk mencari judul. Open Setting untuk mengubah bahasa antarmuka atau mengelola aturan dan langganan.

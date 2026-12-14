@@ -13,6 +13,20 @@ TaleMix에서 소설과 만화를 읽고, 동영상을 보고, 오디오를 들�
 - **Android** — 다운로드 링크 준비 중
 - **iOS** — 다운로드 링크 준비 중
 
+## 스크린샷
+
+| 홈 | 검색 | 숏드라마 |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="홈"> | <img src="../../screenshots/search.png" width="200" alt="검색"> | <img src="../../screenshots/shorts.png" width="200" alt="숏드라마"> |
+
+| 기록 | 카테고리 | 소설 읽기 |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="기록"> | <img src="../../screenshots/classify.png" width="200" alt="카테고리"> | <img src="../../screenshots/read.png" width="200" alt="소설 읽기"> |
+
+| 만화 읽기 | 동영상 재생 | 내 다운로드 |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="만화 읽기"> | <img src="../../screenshots/play.png" width="200" alt="동영상 재생"> | <img src="../../screenshots/download.png" width="200" alt="내 다운로드"> |
+
 ## 시작하기
 
 발견 탭에서 활성화된 소스를 둘러보거나 검색 탭에서 작품을 찾으세요. 설정에서 언어를 바꾸고 규칙과 구독을 관리할 수 있습니다.

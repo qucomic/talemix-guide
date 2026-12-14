@@ -15,6 +15,20 @@
 - **Android** — رابط التنزيل غير متاح بعد
 - **iOS** — رابط التنزيل غير متاح بعد
 
+## لقطات الشاشة
+
+| الرئيسية | البحث | مسلسلات قصيرة |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="الرئيسية"> | <img src="../../screenshots/search.png" width="200" alt="البحث"> | <img src="../../screenshots/shorts.png" width="200" alt="مسلسلات قصيرة"> |
+
+| السجل | الفئات | قارئ الروايات |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="السجل"> | <img src="../../screenshots/classify.png" width="200" alt="الفئات"> | <img src="../../screenshots/read.png" width="200" alt="قارئ الروايات"> |
+
+| قارئ المانغا | مشغّل الفيديو | تنزيلاتي |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="قارئ المانغا"> | <img src="../../screenshots/play.png" width="200" alt="مشغّل الفيديو"> | <img src="../../screenshots/download.png" width="200" alt="تنزيلاتي"> |
+
 ## البدء
 
 افتح الاستكشاف لتصفّح المصادر المفعّلة، أو ابحث عن عمل. لتغيير لغة الواجهة أو إدارة القواعد والاشتراكات، افتح الإعدادات.

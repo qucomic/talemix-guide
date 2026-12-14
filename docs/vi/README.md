@@ -13,6 +13,20 @@ Hãy chọn một bản phát hành sẵn sàng cho thiết bị của bạn. H�
 - **Android** — Chưa có liên kết tải xuống
 - **iOS** — Chưa có liên kết tải xuống
 
+## Ảnh chụp màn hình
+
+| Trang chủ | Tìm kiếm | Phim ngắn |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="Trang chủ"> | <img src="../../screenshots/search.png" width="200" alt="Tìm kiếm"> | <img src="../../screenshots/shorts.png" width="200" alt="Phim ngắn"> |
+
+| Lịch sử | Danh mục | Đọc tiểu thuyết |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="Lịch sử"> | <img src="../../screenshots/classify.png" width="200" alt="Danh mục"> | <img src="../../screenshots/read.png" width="200" alt="Đọc tiểu thuyết"> |
+
+| Đọc manga | Phát video | Tệp tải xuống của tôi |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="Đọc manga"> | <img src="../../screenshots/play.png" width="200" alt="Phát video"> | <img src="../../screenshots/download.png" width="200" alt="Tệp tải xuống của tôi"> |
+
 ## Bắt đầu
 
 Mở tìm kiếm để duyệt tìm kiếm nguồn, hoặc dùng Tìm kiếm để tìm tiêu đề. Thiết lập Mở để thay đổi ngôn ngữ giao diện, hoặc quản lý các quy tắc và đăng ký.

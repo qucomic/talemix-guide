@@ -13,6 +13,20 @@ Escolha uma versão disponível para o seu dispositivo. Importar uma regra ou as
 - **Android** — Link de download pendente
 - **iOS** — Link de download pendente
 
+## Capturas de tela
+
+| Início | Buscar | Minidramas |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="Início"> | <img src="../../screenshots/search.png" width="200" alt="Buscar"> | <img src="../../screenshots/shorts.png" width="200" alt="Minidramas"> |
+
+| Histórico | Categorias | Leitor de romances |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="Histórico"> | <img src="../../screenshots/classify.png" width="200" alt="Categorias"> | <img src="../../screenshots/read.png" width="200" alt="Leitor de romances"> |
+
+| Leitor de mangá | Reprodutor de vídeo | Meus downloads |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="Leitor de mangá"> | <img src="../../screenshots/play.png" width="200" alt="Reprodutor de vídeo"> | <img src="../../screenshots/download.png" width="200" alt="Meus downloads"> |
+
 ## Primeiros passos
 
 Abrir o Descobrir para procurar fontes habilitadas, ou usar o Procurar para encontrar um título. Abrir Configurações para alterar o idioma da interface ou gerenciar regras e assinaturas.

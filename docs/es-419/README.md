@@ -13,6 +13,20 @@ Elija una versión disponible para su dispositivo. Importe una regla o suscripci
 - **Android** — Enlace de descarga pendiente
 - **iOS** — Enlace de descarga pendiente
 
+## Capturas de pantalla
+
+| Inicio | Buscar | Dramas |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="Inicio"> | <img src="../../screenshots/search.png" width="200" alt="Buscar"> | <img src="../../screenshots/shorts.png" width="200" alt="Dramas"> |
+
+| Historial | Categorías | Lector de novelas |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="Historial"> | <img src="../../screenshots/classify.png" width="200" alt="Categorías"> | <img src="../../screenshots/read.png" width="200" alt="Lector de novelas"> |
+
+| Lector de manga | Reproductor de video | Mis descargas |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="Lector de manga"> | <img src="../../screenshots/play.png" width="200" alt="Reproductor de video"> | <img src="../../screenshots/download.png" width="200" alt="Mis descargas"> |
+
 ## Primeros pasos
 
 Abrir Descubrir buscar fuentes habilitadas, o utilizar Buscar encontrar un título. Abrir ajustes para cambiar el idioma de la interfaz o gestionar reglas y suscripciones.

@@ -13,6 +13,20 @@ Pumili ng magagamit na release para sa iyong gadyet.
 - **Android** — Wala pang link ng download
 - **iOS** — Wala pang link ng download
 
+## Mga screenshot
+
+| Home | Maghanap | Maiikling drama |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="Home"> | <img src="../../screenshots/search.png" width="200" alt="Maghanap"> | <img src="../../screenshots/shorts.png" width="200" alt="Maiikling drama"> |
+
+| Kasaysayan | Mga kategorya | Pagbasa ng nobela |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="Kasaysayan"> | <img src="../../screenshots/classify.png" width="200" alt="Mga kategorya"> | <img src="../../screenshots/read.png" width="200" alt="Pagbasa ng nobela"> |
+
+| Pagbasa ng manga | Video player | Mga download ko |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="Pagbasa ng manga"> | <img src="../../screenshots/play.png" width="200" alt="Video player"> | <img src="../../screenshots/download.png" width="200" alt="Mga download ko"> |
+
 ## Pagsisimula
 
 Ang Open Discover upang browse ay nagpapahintulot sa mga sources, o gamitin ang Search upang mahanap ang isang pamagat. Open Settings upang baguhin ang interface language o pangasiwaan ang mga tuntunin at suskripsiyon.

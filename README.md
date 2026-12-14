@@ -13,6 +13,20 @@ Choose an available release for your device. Import a rule or subscription to ad
 - **Android** — Download link pending
 - **iOS** — Download link pending
 
+## Screenshots
+
+| Home | Search | Short dramas |
+|:---:|:---:|:---:|
+| <img src="screenshots/home.png" width="200" alt="Home"> | <img src="screenshots/search.png" width="200" alt="Search"> | <img src="screenshots/shorts.png" width="200" alt="Short dramas"> |
+
+| History | Categories | Novel reader |
+|:---:|:---:|:---:|
+| <img src="screenshots/history.png" width="200" alt="History"> | <img src="screenshots/classify.png" width="200" alt="Categories"> | <img src="screenshots/read.png" width="200" alt="Novel reader"> |
+
+| Manga reader | Video player | Downloads |
+|:---:|:---:|:---:|
+| <img src="screenshots/comic_read.png" width="200" alt="Manga reader"> | <img src="screenshots/play.png" width="200" alt="Video player"> | <img src="screenshots/download.png" width="200" alt="Downloads"> |
+
 ## Get started
 
 Open Discover to browse enabled sources, or use Search to find a title. Open Settings to change the interface language or manage rules and subscriptions.

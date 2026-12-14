@@ -13,6 +13,20 @@
 - **Android** — ダウンロードリンクは準備中
 - **iOS** — ダウンロードリンクは準備中
 
+## スクリーンショット
+
+| ホーム | 検索 | ショートドラマ |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="ホーム"> | <img src="../../screenshots/search.png" width="200" alt="検索"> | <img src="../../screenshots/shorts.png" width="200" alt="ショートドラマ"> |
+
+| 履歴 | カテゴリ | 小説ビューア |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="履歴"> | <img src="../../screenshots/classify.png" width="200" alt="カテゴリ"> | <img src="../../screenshots/read.png" width="200" alt="小説ビューア"> |
+
+| マンガビューア | 動画再生 | ダウンロード |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="マンガビューア"> | <img src="../../screenshots/play.png" width="200" alt="動画再生"> | <img src="../../screenshots/download.png" width="200" alt="ダウンロード"> |
+
 ## はじめに
 
 「見つける」で有効なソースを閲覧するか、「検索」で作品を探します。言語の変更やルール・購読の管理は「設定」から行えます。

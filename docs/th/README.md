@@ -13,6 +13,20 @@
 - **Android** — ยังไม่มีลิงก์ดาวน์โหลด
 - **iOS** — ยังไม่มีลิงก์ดาวน์โหลด
 
+## ภาพหน้าจอ
+
+| หน้าแรก | ค้นหา | ละครสั้น |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="หน้าแรก"> | <img src="../../screenshots/search.png" width="200" alt="ค้นหา"> | <img src="../../screenshots/shorts.png" width="200" alt="ละครสั้น"> |
+
+| ประวัติ | หมวดหมู่ | อ่านนิยาย |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="ประวัติ"> | <img src="../../screenshots/classify.png" width="200" alt="หมวดหมู่"> | <img src="../../screenshots/read.png" width="200" alt="อ่านนิยาย"> |
+
+| อ่านมังงะ | เล่นวิดีโอ | รายการดาวน์โหลดของฉัน |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="อ่านมังงะ"> | <img src="../../screenshots/play.png" width="200" alt="เล่นวิดีโอ"> | <img src="../../screenshots/download.png" width="200" alt="รายการดาวน์โหลดของฉัน"> |
+
 ## เริ่มต้นใช้งาน
 
 เปิดการค้นหาเพื่อเปิดใช้งานแหล่งอ้างอิงหรือใช้การค้นหาเพื่อค้นหาชื่อเรื่องตั้งค่าที่จะเปิดเพื่อเปลี่ยนภาษาส่วนติดต่อผู้ใช้หรือจัดการกฏและรายการย่อยต่างๆ

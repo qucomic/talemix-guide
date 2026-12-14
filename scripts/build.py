@@ -67,6 +67,61 @@ def sample_links(t, prefix):
     )
 
 
+# Keep the source repository’s filenames so each preview is replaceable in place.
+SCREENSHOT_LABELS = {
+    "en": ("Screenshots", "Home", "Categories", "Novel reader", "Manga reader", "Video player"),
+    "zh": ("项目截图", "首页", "分类", "小说阅读", "漫画阅读", "视频播放"),
+    "zh-Hant": ("專案截圖", "首頁", "分類", "小說閱讀", "漫畫閱讀", "影片播放"),
+    "ja": ("スクリーンショット", "ホーム", "カテゴリ", "小説ビューア", "マンガビューア", "動画再生"),
+    "ko": ("스크린샷", "홈", "카테고리", "소설 읽기", "만화 읽기", "동영상 재생"),
+    "es-419": ("Capturas de pantalla", "Inicio", "Categorías", "Lector de novelas", "Lector de manga", "Reproductor de video"),
+    "pt-BR": ("Capturas de tela", "Início", "Categorias", "Leitor de romances", "Leitor de mangá", "Reprodutor de vídeo"),
+    "id": ("Tangkapan layar", "Beranda", "Kategori", "Pembaca novel", "Pembaca manga", "Pemutar video"),
+    "hi-IN": ("स्क्रीनशॉट", "होम", "श्रेणियाँ", "उपन्यास रीडर", "मांगा रीडर", "वीडियो प्लेयर"),
+    "vi": ("Ảnh chụp màn hình", "Trang chủ", "Danh mục", "Đọc tiểu thuyết", "Đọc manga", "Phát video"),
+    "th": ("ภาพหน้าจอ", "หน้าแรก", "หมวดหมู่", "อ่านนิยาย", "อ่านมังงะ", "เล่นวิดีโอ"),
+    "fr": ("Captures d’écran", "Accueil", "Catégories", "Lecteur de romans", "Lecteur de mangas", "Lecteur vidéo"),
+    "ru": ("Скриншоты", "Главная", "Категории", "Чтение романов", "Чтение манги", "Видеоплеер"),
+    "fil": ("Mga screenshot", "Home", "Mga kategorya", "Pagbasa ng nobela", "Pagbasa ng manga", "Video player"),
+    "ms": ("Tangkapan skrin", "Laman utama", "Kategori", "Pembaca novel", "Pembaca manga", "Pemain video"),
+    "ar": ("لقطات الشاشة", "الرئيسية", "الفئات", "قارئ الروايات", "قارئ المانغا", "مشغّل الفيديو"),
+}
+
+
+def screenshot_section(locale, t, prefix):
+    title, home, category, reader, manga, video = SCREENSHOT_LABELS[locale]
+    rows = (
+        ((home, "home.png"), (SEARCH_LABELS[locale], "search.png"), (DRAMA_LABELS[locale], "shorts.png")),
+        ((HISTORY_LABELS[locale], "history.png"), (category, "classify.png"), (reader, "read.png")),
+        ((manga, "comic_read.png"), (video, "play.png"), (t["downloads"], "download.png")),
+    )
+    tables = []
+    for row in rows:
+        headings = " | ".join(label for label, _ in row)
+        images = " | ".join(
+            f'<img src="{prefix}screenshots/{name}" width="200" alt="{escape(label)}">'
+            for label, name in row
+        )
+        tables.append(f"| {headings} |\n|:---:|:---:|:---:|\n| {images} |")
+    return f"## {title}\n\n" + "\n\n".join(tables)
+
+
+SEARCH_LABELS = dict(zip(LANGUAGES, (
+    "Search", "搜索", "搜尋", "検索", "검색", "Buscar", "Buscar", "Cari",
+    "खोज", "Tìm kiếm", "ค้นหา", "Recherche", "Поиск", "Maghanap", "Cari", "البحث",
+)))
+
+HISTORY_LABELS = dict(zip(LANGUAGES, (
+    "History", "历史", "歷史", "履歴", "기록", "Historial", "Histórico", "Riwayat",
+    "इतिहास", "Lịch sử", "ประวัติ", "Historique", "История", "Kasaysayan", "Sejarah", "السجل",
+)))
+
+DRAMA_LABELS = dict(zip(LANGUAGES, (
+    "Short dramas", "短剧", "短劇", "ショートドラマ", "숏드라마", "Dramas", "Minidramas", "Drama pendek",
+    "शॉर्ट ड्रामा", "Phim ngắn", "ละครสั้น", "Séries courtes", "Мини-сериалы", "Maiikling drama", "Drama pendek", "مسلسلات قصيرة",
+)))
+
+
 def home(locale, t, prefix, docs, releases):
     links = f'[{t["guide"]}]({docs}{locale}/rules.md) · [{t["examples"]}]({prefix}rule_example/all.json)'
     release_lines = "\n".join(
@@ -84,6 +139,8 @@ def home(locale, t, prefix, docs, releases):
 {t['installText']}
 
 {release_lines}
+
+{screenshot_section(locale, t, prefix)}
 
 ## {t['gettingStarted']}
 

@@ -13,6 +13,20 @@
 - **Android** — डाउनलोड लिंक अभी उपलब्ध नहीं है
 - **iOS** — डाउनलोड लिंक अभी उपलब्ध नहीं है
 
+## स्क्रीनशॉट
+
+| होम | खोज | शॉर्ट ड्रामा |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/home.png" width="200" alt="होम"> | <img src="../../screenshots/search.png" width="200" alt="खोज"> | <img src="../../screenshots/shorts.png" width="200" alt="शॉर्ट ड्रामा"> |
+
+| इतिहास | श्रेणियाँ | उपन्यास रीडर |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/history.png" width="200" alt="इतिहास"> | <img src="../../screenshots/classify.png" width="200" alt="श्रेणियाँ"> | <img src="../../screenshots/read.png" width="200" alt="उपन्यास रीडर"> |
+
+| मांगा रीडर | वीडियो प्लेयर | मेरे डाउनलोड |
+|:---:|:---:|:---:|
+| <img src="../../screenshots/comic_read.png" width="200" alt="मांगा रीडर"> | <img src="../../screenshots/play.png" width="200" alt="वीडियो प्लेयर"> | <img src="../../screenshots/download.png" width="200" alt="मेरे डाउनलोड"> |
+
 ## शुरुआत करें
 
 सक्षम स्रोतों को ब्राउज़ करने के लिए ओपन डिस्कवर करें, या एक शीर्षक खोजने के लिए खोज का उपयोग करें। इंटरफ़ेस भाषा बदलने या नियमों और सदस्यता का प्रबंधन करने के लिए ओपन सेटिंग।
