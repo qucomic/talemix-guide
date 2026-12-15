@@ -77,11 +77,7 @@ Ang mga inirerekomendang ratio ng imahe ay 5:7 para sa mga kategorya at 1:1 para
 
 ## Magbigay ng mga halimbawa
 
-Ang mga halimbawang ito ay gumagamit ng orihinal na demo nilalaman ng demo na may permanenteng resulta ng paghahanap, kaya maaari mong suriin ang buong daloy nang walang account.
-
-[Lahat ng apat na halimbawa](../../rule_example/all.json) · [Mga nobela](../../rule_example/novel.json) · [Manga](../../rule_example/manga.json) · [Mga video](../../rule_example/video.json) · [Audio](../../rule_example/audio.json) · [Ang awtor na ad fields JSON](../../rule_example/rule_ads.json)
-
-Ang mga nakabigkis na alituntunin ay pumupuntirya sa lokal na demo server. Kapag may host sa lugar na ito, itakda ang base publiko na URL sa oras ng pagtatayo upang lumikha ng mga file ng pag-aangkat na nakaturo sa iyong mga hosted integrated.
+[Magbigay ng mga halimbawa](../../rule_example/all.json) · [Ang awtor na ad fields JSON](../../rule_example/rule_ads.json)
 
 ## Pag - unlad ng pamamahala
 

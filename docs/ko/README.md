@@ -77,11 +77,7 @@ TaleMix에서 소설과 만화를 읽고, 동영상을 보고, 오디오를 들�
 
 ## 규칙 예제
 
-번들 또는 개별 JSON 파일을 다운로드하고 규칙 관리에서 가져 오기. 이 예제는 고정 검색 결과와 원본 데모 콘텐츠를 사용하므로 계정없이 전체 흐름을 검사 할 수 있습니다.
-
-[모든 4개의 예](../../rule_example/all.json) · [소설](../../rule_example/novel.json) · [만화](../../rule_example/manga.json) · [동영상](../../rule_example/video.json) · [오디오](../../rule_example/audio.json) · [저자 광고 필드 JSON](../../rule_example/rule_ads.json)
-
-번들 된 규칙은 로컬 데모 서버를 대상으로합니다. 이 사이트를 호스팅 할 때, 빌드 시간에 공개 기본 URL을 설정하여 호스팅 된 고정물에 대한 가져 오기 파일을 생성하십시오.
+[규칙 예제](../../rule_example/all.json) · [저자 광고 필드 JSON](../../rule_example/rule_ads.json)
 
 ## 규칙 개발
 

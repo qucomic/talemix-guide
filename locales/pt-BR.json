@@ -14,9 +14,6 @@
   "gettingStartedText": "Abrir o Descobrir para procurar fontes habilitadas, ou usar o Procurar para encontrar um título. Abrir Configurações para alterar o idioma da interface ou gerenciar regras e assinaturas.",
   "authorTitle": "Criar uma regra",
   "authorText": "O guia percorre uma regra a partir do seu primeiro pedido para o conteúdo mostrado no leitor ou jogador. Tente o pacote de exemplo para ver como os campos se encaixam.",
-  "exampleText": "Baixe o pacote ou um arquivo JSON individual e importe-o do gerenciamento de regras. Estes exemplos usam conteúdo de demonstração original com um resultado de pesquisa fixo, para que você possa inspecionar o fluxo completo sem uma conta.",
-  "exampleNote": "As regras empacotadas visam o servidor de demonstração local. Ao hospedar este site, defina o URL da base pública em tempo de compilação para gerar arquivos de importação que apontem para suas instalações hospedadas.",
-  "allExamples": "Todos os quatro exemplos",
   "novel": "Romances",
   "manga": "Mangá",
   "video": "Vídeos",
@@ -57,6 +54,5 @@
   "troubleshooting2": "Para obter resultados vazios, verifique se o servidor retornou uma página de login, uma página de erro ou um formato de resposta diferente. Um status HTTP bem- sucedido não garante que a resposta contenha conteúdo.",
   "troubleshooting3": "Ao compartilhar um relatório de erro, inclua a versão do aplicativo, o tipo de conteúdo, a fase falhada e uma regra mínima ou resposta redigida. Remova endereços privados e credenciais.",
   "codeCaption": "Exemplo de sintaxe",
-  "sampleTitle": "Exemplos para baixar",
-  "sampleIntro": "Estas regras de exemplo usam selectores CSS e dispositivos de HTML simples. Leia o JSON para cada tipo de conteúdo ou importe o pacote combinado."
+  "sampleTitle": "Exemplos para baixar"
 }

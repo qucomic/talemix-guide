@@ -77,11 +77,7 @@ Rasio gambar yang disarankan adalah 5:7 untuk kategori dan 1:1 untuk detail dan 
 
 ## Contoh-contoh peraturan dalam perumpamaan Yesus
 
-Muaturun bundel atau berkas JSON individu dan impor dari manajemen Rule. Contoh-contoh ini menggunakan konten demo asli dengan hasil pencarian tetap, sehingga Anda dapat memeriksa aliran penuh tanpa akun.
-
-[Semua empat contoh](../../rule_example/all.json) · [Novel](../../rule_example/novel.json) · [Manga](../../rule_example/manga.json) · [Video](../../rule_example/video.json) · [Audio](../../rule_example/audio.json) · [Medan iklan penulis author Author JSON](../../rule_example/rule_ads.json)
-
-Aturan yang dibundel menargetkan server demo lokal. Ketika hosting situs ini, set URL basis publik pada waktu build untuk menghasilkan berkas impor yang menunjuk ke fixtures host Anda.
+[Contoh-contoh peraturan dalam perumpamaan Yesus](../../rule_example/all.json) · [Medan iklan penulis author Author JSON](../../rule_example/rule_ads.json)
 
 ## Pengembangan Aturan olean olean
 

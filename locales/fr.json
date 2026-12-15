@@ -14,9 +14,6 @@
   "gettingStartedText": "Ouvrez Découvrir pour parcourir les sources activées, ou utilisez Recherche pour trouver un titre. Ouvrez Paramètres pour modifier le langage de l'interface ou gérer les règles et abonnements.",
   "authorTitle": "Écrire une règle",
   "authorText": "Le guide passe par une règle allant de sa première demande au contenu affiché dans le lecteur ou le lecteur. Essayez le paquet d'exemples pour voir comment les champs s'harmonisent.",
-  "exampleText": "Téléchargez le bundle ou un fichier JSON individuel et importez-le à partir de la gestion des règles. Ces exemples utilisent le contenu démo original avec un résultat de recherche fixe, de sorte que vous pouvez inspecter le flux complet sans compte.",
-  "exampleNote": "Lors de l'hébergement de ce site, définissez l'URL de base publique au moment de la construction pour générer des fichiers d'importation qui pointent vers vos installations hébergées.",
-  "allExamples": "Les quatre exemples",
   "novel": "Romans",
   "manga": "Mangas",
   "video": "Vidéos",
@@ -57,6 +54,5 @@
   "troubleshooting2": "Pour les résultats vides, vérifiez si le serveur a renvoyé une page de connexion, une page d'erreur ou un autre format de réponse. Un statut HTTP réussi ne garantit pas que la réponse contient du contenu.",
   "troubleshooting3": "Lorsque vous partagez un rapport de bogue, incluez la version de l'application, le type de contenu, l'étape échouée et une règle minimale ou une réponse expurgée.",
   "codeCaption": "Exemple de syntaxe",
-  "sampleTitle": "Télécharger les règles d’exemple",
-  "sampleIntro": "Ces règles d'exemple utilisent des sélecteurs CSS et des luminaires HTML simples. Lisez le JSON pour chaque type de contenu, ou importez le paquet combiné."
+  "sampleTitle": "Télécharger les règles d’exemple"
 }

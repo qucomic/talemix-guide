@@ -77,11 +77,7 @@
 
 ## 规则示例
 
-下载完整示例包或单个 JSON，在「规则管理」中导入。示例使用原创测试内容，搜索固定返回一个作品。
-
-[所有四个例子](../../rule_example/all.json) · [小说](../../rule_example/novel.json) · [漫画](../../rule_example/manga.json) · [视频](../../rule_example/video.json) · [音频](../../rule_example/audio.json) · [广告字段说明 JSON](../../rule_example/rule_ads.json)
-
-仓库内的规则默认使用本地演示服务。部署时把公开站点的根网址传给构建脚本，便可生成访问已部署示例的规则文件。
+[规则示例](../../rule_example/all.json) · [广告字段说明 JSON](../../rule_example/rule_ads.json)
 
 ## 规则开发
 

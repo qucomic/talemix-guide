@@ -77,11 +77,7 @@ Rasio gambar yang direkomendasikan adalah 5: 7 untuk kategori dan 1: 1 untuk rin
 
 ## Aturan contoh
 
-Unduh berkas bundel atau individu JSON dan impor dari manajemen Aturan. Contoh-contoh ini memakai isi demo asli dengan hasil pencarian tetap, sehingga Anda dapat memeriksa arus penuh tanpa akun.
-
-[Semua empat contoh](../../rule_example/all.json) · [Novel](../../rule_example/novel.json) · [Manga](../../rule_example/manga.json) · [Video](../../rule_example/video.json) · [Audio](../../rule_example/audio.json) · [Ruas iklan penulis JSON](../../rule_example/rule_ads.json)
-
-Aturan yang bundled menargetkan server demo lokal. Ketika hosting situs ini, atur URL basis publik pada waktu membangun untuk membuat berkas impor yang menunjuk ke fixtures hosted Anda.
+[Aturan contoh](../../rule_example/all.json) · [Ruas iklan penulis JSON](../../rule_example/rule_ads.json)
 
 ## Pembangunan aturan
 

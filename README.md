@@ -77,11 +77,7 @@ Recommended image ratios are 5:7 for categories and 1:1 for details and chapter-
 
 ## Rule examples
 
-Download the bundle or an individual JSON file and import it from Rule management. These examples use original demo content with a fixed search result, so you can inspect the full flow without an account.
-
-[All four examples](rule_example/all.json) · [Novel](rule_example/novel.json) · [Manga](rule_example/manga.json) · [Video](rule_example/video.json) · [Audio](rule_example/audio.json) · [Author ad fields JSON](rule_example/rule_ads.json)
-
-The bundled rules target the local demo server. When hosting this site, set the public base URL at build time to generate import files that point to your hosted fixtures.
+[Rule examples](rule_example/all.json) · [Author ad fields JSON](rule_example/rule_ads.json)
 
 ## Rule development
 

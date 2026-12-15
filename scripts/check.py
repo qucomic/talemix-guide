@@ -4,7 +4,7 @@ import json
 import re
 from urllib.parse import urlsplit
 
-from build import KINDS, LANGUAGES, ROOT
+from build import LANGUAGES, ROOT
 
 def fenced_blocks(text):
     return re.findall(r"^(```[^\n]*\n.*?^```)[ \t]*$", text, re.M | re.S)
@@ -83,10 +83,11 @@ for readme in [ROOT / "README.md", *(ROOT / "docs" / locale / "README.md" for lo
 
 folder = ROOT / "rule_example"
 rules = json.loads((folder / "all.json").read_text(encoding="utf-8"))
-assert {rule["contentType"] for rule in rules} == set(KINDS) and len(rules) == len(KINDS)
-for rule in rules:
-    fixture = ROOT / "fixtures" / rule["contentType"]
-    assert all((fixture / name).is_file() for name in ("catalog.html", "detail.html", "chapter.html"))
-    assert rule == json.loads((folder / f'{rule["contentType"]}.json').read_text(encoding="utf-8"))
+assert isinstance(rules, list)
+assert all(
+    (isinstance(rule, str) and rule.startswith("talemix://"))
+    or (isinstance(rule, dict) and rule.get("id") and rule.get("name"))
+    for rule in rules
+), "Invalid example rule bundle"
 block_count = sum(len(fenced_blocks(text)) for text in source_text.values())
 print(f"Verified {len(LANGUAGES)} languages, {len(chapter_names)} manual files and {block_count} matching code blocks per language, and {len(rules)} example rules.")

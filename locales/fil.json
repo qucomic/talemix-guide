@@ -14,9 +14,6 @@
   "gettingStartedText": "Ang Open Discover upang browse ay nagpapahintulot sa mga sources, o gamitin ang Search upang mahanap ang isang pamagat. Open Settings upang baguhin ang interface language o pangasiwaan ang mga tuntunin at suskripsiyon.",
   "authorTitle": "Sumulat ng panuntunan",
   "authorText": "Ang giya ay lumalakad sa isang tuntunin mula sa unang kahilingan nito tungo sa nilalaman na ipinakikita sa mambabasa o manlalaro. Subukan ang halimbawang bungkos upang makita kung paano nagkakasiya ang mga bukid.",
-  "exampleText": "Ang mga halimbawang ito ay gumagamit ng orihinal na demo nilalaman ng demo na may permanenteng resulta ng paghahanap, kaya maaari mong suriin ang buong daloy nang walang account.",
-  "exampleNote": "Ang mga nakabigkis na alituntunin ay pumupuntirya sa lokal na demo server. Kapag may host sa lugar na ito, itakda ang base publiko na URL sa oras ng pagtatayo upang lumikha ng mga file ng pag-aangkat na nakaturo sa iyong mga hosted integrated.",
-  "allExamples": "Lahat ng apat na halimbawa",
   "novel": "Mga nobela",
   "manga": "Manga",
   "video": "Mga video",
@@ -57,6 +54,5 @@
   "troubleshooting2": "Para sa walang saysay na mga resulta, silipin kung ibinalik ng server ang isang login page, isang error page, o iba pang reaksyon format. Ang isang matagumpay na katayuan ng HTTP ay hindi gumagarantiya sa tugon ay naglalaman ng nilalaman.",
   "troubleshooting3": "Kapag ibinabahagi ang isang ulat ng bug, isama ang ap version, content type, bigong entablado, at kaunting tuntunin o reaktadong tugon. Alisin ang mga pribadong address at kredensiyal.",
   "codeCaption": "Halimbawa ng syntax",
-  "sampleTitle": "I-download ang mga halimbawa",
-  "sampleIntro": "Ang sampol na mga tuntuning ito ay gumagamit ng CSS pilitors at mga simpleng HTML counctures. Basahin ang JSON para sa bawat uri ng nilalaman, o mag-angkat ng pinagsamang bungkos."
+  "sampleTitle": "I-download ang mga halimbawa"
 }

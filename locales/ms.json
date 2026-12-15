@@ -14,9 +14,6 @@
   "gettingStartedText": "Open Discover untuk melayari sumber yang diaktifkan, atau gunakan Search untuk mencari judul. Open Setting untuk mengubah bahasa antarmuka atau mengelola aturan dan langganan.",
   "authorTitle": "Tulis peraturan sumber",
   "authorText": "Panduan panduan berjalan melalui sebuah aturan dari permintaan pertamanya kepada konten yang ditampilkan dalam pembaca atau pemain.Coba bundel contoh untuk melihat bagaimana bidang-bidang saling cocok.",
-  "exampleText": "Muaturun bundel atau berkas JSON individu dan impor dari manajemen Rule. Contoh-contoh ini menggunakan konten demo asli dengan hasil pencarian tetap, sehingga Anda dapat memeriksa aliran penuh tanpa akun.",
-  "exampleNote": "Aturan yang dibundel menargetkan server demo lokal. Ketika hosting situs ini, set URL basis publik pada waktu build untuk menghasilkan berkas impor yang menunjuk ke fixtures host Anda.",
-  "allExamples": "Semua empat contoh",
   "novel": "Novel",
   "manga": "Manga",
   "video": "Video",
@@ -57,6 +54,5 @@
   "troubleshooting2": "Untuk hasil kosong, periksa apakah server mengembalikan halaman log masuk, halaman galat, atau format respon yang berbeda. Status HTTP yang sukses tidak menjamin respon berisi konten.",
   "troubleshooting3": "Saat berbagi laporan bug, termasuk versi aplikasi, tipe konten, tahap gagal, dan aturan minimal atau respon yang dicadangkan. Hapus alamat pribadi dan kelayakan.",
   "codeCaption": "Contoh sintaks",
-  "sampleTitle": "Muat turun contoh peraturan",
-  "sampleIntro": "Aturan sampel ini menggunakan pemilih CSS dan fixture HTML sederhana. Baca JSON untuk setiap jenis konten, atau impor bundel gabungan."
+  "sampleTitle": "Muat turun contoh peraturan"
 }

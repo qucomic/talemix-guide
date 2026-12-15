@@ -77,11 +77,7 @@ Razões de imagem recomendadas são 5:7 para categorias e 1:1 para detalhes e an
 
 ## Exemplos de regras
 
-Baixe o pacote ou um arquivo JSON individual e importe-o do gerenciamento de regras. Estes exemplos usam conteúdo de demonstração original com um resultado de pesquisa fixo, para que você possa inspecionar o fluxo completo sem uma conta.
-
-[Todos os quatro exemplos](../../rule_example/all.json) · [Romances](../../rule_example/novel.json) · [Mangá](../../rule_example/manga.json) · [Vídeos](../../rule_example/video.json) · [Áudio](../../rule_example/audio.json) · [Campos de anúncios do autor JSON](../../rule_example/rule_ads.json)
-
-As regras empacotadas visam o servidor de demonstração local. Ao hospedar este site, defina o URL da base pública em tempo de compilação para gerar arquivos de importação que apontem para suas instalações hospedadas.
+[Exemplos de regras](../../rule_example/all.json) · [Campos de anúncios do autor JSON](../../rule_example/rule_ads.json)
 
 ## Desenvolvimento de regras
 

@@ -77,11 +77,7 @@ Los ratios de imagen recomendados son 5:7 para las categorías y 1:1 para los de
 
 ## Ejemplos de la regla
 
-Descargue el paquete o un archivo JSON individual e importe de la gestión Regla. Estos ejemplos utilizan el contenido demo original con un resultado de búsqueda fijo, para que pueda inspeccionar el flujo completo sin una cuenta.
-
-[Todos los cuatro ejemplos](../../rule_example/all.json) · [Novelas](../../rule_example/novel.json) · [Manga](../../rule_example/manga.json) · [Videos](../../rule_example/video.json) · [Audio](../../rule_example/audio.json) · [Campos de anuncios JSON](../../rule_example/rule_ads.json)
-
-Las reglas agrupadas apuntan al servidor demo local. Al hospedar este sitio, establecer la URL de base pública en tiempo de construcción para generar archivos de importación que apuntan a sus accesorios hospedados.
+[Ejemplos de la regla](../../rule_example/all.json) · [Campos de anuncios JSON](../../rule_example/rule_ads.json)
 
 ## Desarrollo de las normas
 

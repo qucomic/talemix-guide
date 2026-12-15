@@ -77,11 +77,7 @@ Les ratios d'image recommandés sont 5:7 pour les catégories et 1:1 pour les d�
 
 ## Exemples de règles
 
-Téléchargez le bundle ou un fichier JSON individuel et importez-le à partir de la gestion des règles. Ces exemples utilisent le contenu démo original avec un résultat de recherche fixe, de sorte que vous pouvez inspecter le flux complet sans compte.
-
-[Les quatre exemples](../../rule_example/all.json) · [Romans](../../rule_example/novel.json) · [Mangas](../../rule_example/manga.json) · [Vidéos](../../rule_example/video.json) · [Audio](../../rule_example/audio.json) · [Champs d'annonce d'auteur JSON](../../rule_example/rule_ads.json)
-
-Lors de l'hébergement de ce site, définissez l'URL de base publique au moment de la construction pour générer des fichiers d'importation qui pointent vers vos installations hébergées.
+[Exemples de règles](../../rule_example/all.json) · [Champs d'annonce d'auteur JSON](../../rule_example/rule_ads.json)
 
 ## Développement des règles
 

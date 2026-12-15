@@ -77,11 +77,7 @@
 
 ## ルール例
 
-バンドルまたは個々のJSONファイルをダウンロードし、ルール管理からインポートします。 これらの例は、固定検索結果で元のデモコンテンツを使用しており、アカウントなしでフルフローを調べることができます。
-
-[すべての4つの例](../../rule_example/all.json) · [小説](../../rule_example/novel.json) · [漫画](../../rule_example/manga.json) · [動画](../../rule_example/video.json) · [音声](../../rule_example/audio.json) · [著者の広告分野 JSON](../../rule_example/rule_ads.json)
-
-バンドルされたルールは、ローカルのデモサーバを対象としています。このサイトをホスティングする際には、公開ベースURLをビルド時に設定して、ホストされたフィクスチャーを指すインポートファイルを生成します。
+[ルール例](../../rule_example/all.json) · [著者の広告分野 JSON](../../rule_example/rule_ads.json)
 
 ## ルール開発
 

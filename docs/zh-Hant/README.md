@@ -77,11 +77,7 @@
 
 ## 規則範例
 
-下載完整示例包或單個 JSON，在「規則管理」中匯入。示例使用原創測試內容，搜尋固定返回一個作品。
-
-[所有四個例子](../../rule_example/all.json) · [小說](../../rule_example/novel.json) · [漫畫](../../rule_example/manga.json) · [影片](../../rule_example/video.json) · [音訊](../../rule_example/audio.json) · [廣告欄位說明 JSON](../../rule_example/rule_ads.json)
-
-倉庫內的規則預設使用本地演示服務。部署時把公開站點的根網址傳給構建指令碼，便可生成訪問已部署示例的規則檔案。
+[規則範例](../../rule_example/all.json) · [廣告欄位說明 JSON](../../rule_example/rule_ads.json)
 
 ## 規則開發
 

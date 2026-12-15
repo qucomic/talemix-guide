@@ -14,9 +14,6 @@
   "gettingStartedText": "Mở tìm kiếm để duyệt tìm kiếm nguồn, hoặc dùng Tìm kiếm để tìm tiêu đề. Thiết lập Mở để thay đổi ngôn ngữ giao diện, hoặc quản lý các quy tắc và đăng ký.",
   "authorTitle": "Viết quy tắc nguồn",
   "authorText": "Người hướng dẫn đi qua một quy tắc từ lời yêu cầu đầu tiên đến nội dung của độc giả hoặc người chơi.",
-  "exampleText": "Tải về gói hoặc tập tin JSON cá nhân và nhập nó từ bộ quản lý quy tắc. Những ví dụ này dùng nội dung bản mẫu gốc với kết quả tìm kiếm cố định, để bạn có thể kiểm tra dòng chảy đầy đủ mà không cần tài khoản.",
-  "exampleNote": "Các quy tắc đã bó nhắm vào máy phục vụ chứng minh cục bộ. Khi tổ chức nơi Mạng này, hãy đặt địa chỉ URL chung vào lúc xây dựng để tạo tập tin nhập khẩu chỉ tới các thiết bị cố định người chủ.",
-  "allExamples": "Cả bốn ví dụ",
   "novel": "Tiểu thuyết",
   "manga": "Manga",
   "video": "Video",
@@ -57,6 +54,5 @@
   "troubleshooting2": "Để tìm kết quả trống, hãy kiểm tra xem máy phục vụ có trả về một trang đăng nhập, một trang lỗi hay một định dạng trả lời khác. Một trạng thái HTTP thành công không bảo đảm đáp ứng chứa nội dung.",
   "troubleshooting3": "Khi chia sẻ báo cáo lỗi, bao gồm phiên bản ứng dụng, nội dung, giai đoạn thất bại, và một quy tắc tối thiểu hoặc câu trả lời được sửa đổi. Gỡ bỏ địa chỉ và giấy ủy nhiệm riêng.",
   "codeCaption": "Ví dụ cú pháp",
-  "sampleTitle": "Tải ví dụ quy tắc",
-  "sampleIntro": "Những quy tắc mẫu sử dụng các bộ chọn CND và định dạng HTML đơn giản. Đọc JSON cho mỗi kiểu nội dung, hoặc nhập gói kết hợp."
+  "sampleTitle": "Tải ví dụ quy tắc"
 }

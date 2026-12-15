@@ -14,9 +14,6 @@
   "gettingStartedText": "Open Discover to browse enabled sources, or use Search to find a title. Open Settings to change the interface language or manage rules and subscriptions.",
   "authorTitle": "Write a source rule",
   "authorText": "The guide walks through a rule from its first request to the content shown in the reader or player. Try the example bundle to see how the fields fit together.",
-  "exampleText": "Download the bundle or an individual JSON file and import it from Rule management. These examples use original demo content with a fixed search result, so you can inspect the full flow without an account.",
-  "exampleNote": "The bundled rules target the local demo server. When hosting this site, set the public base URL at build time to generate import files that point to your hosted fixtures.",
-  "allExamples": "All four examples",
   "novel": "Novel",
   "manga": "Manga",
   "video": "Video",
@@ -57,6 +54,5 @@
   "troubleshooting2": "For empty results, check whether the server returned a login page, an error page, or a different response format. A successful HTTP status does not guarantee the response contains content.",
   "troubleshooting3": "When sharing a bug report, include the app version, content type, failed stage, and a minimal rule or redacted response. Remove private addresses and credentials.",
   "codeCaption": "Example syntax",
-  "sampleTitle": "Downloadable examples",
-  "sampleIntro": "These sample rules use CSS selectors and simple HTML fixtures. Read the JSON for each content type, or import the combined bundle."
+  "sampleTitle": "Downloadable examples"
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate multilingual repository documentation and demo rules."""
+"""Generate multilingual repository documentation."""
 import argparse
 from html import escape
 import json
@@ -16,7 +16,6 @@ LANGUAGES = {
     "vi": "Tiếng Việt", "th": "ไทย", "fr": "Français", "ru": "Русский",
     "fil": "Filipino", "ms": "Bahasa Melayu", "ar": "العربية",
 }
-KINDS = {"novel": "The Lantern", "manga": "Paper Moon", "video": "Color Bars", "audio": "Studio Tone"}
 
 
 def read_json(path):
@@ -28,14 +27,10 @@ def write(path, contents):
     path.write_text(contents, encoding="utf-8")
 
 
-def write_json(path, data):
-    write(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
-
-
 def validate_url(value):
     parsed = urlsplit(value)
     if parsed.scheme not in {"http", "https"} or not parsed.hostname or parsed.username or parsed.password or parsed.query or parsed.fragment:
-        raise ValueError(f"Expected a public base or download URL: {value}")
+        raise ValueError(f"Expected a public download URL: {value}")
     return value.rstrip("/")
 
 
@@ -46,13 +41,6 @@ def document(locale, title, body):
 
 def languages(prefix, filename):
     return " · ".join(f"[{name}]({prefix}{tag}/{filename})" for tag, name in LANGUAGES.items())
-
-
-def sample_links(t, prefix):
-    return " · ".join(
-        f'[{t[key]}]({prefix}rule_example/{kind}.json)'
-        for kind, key in [("all", "allExamples"), *((kind, kind) for kind in KINDS)]
-    )
 
 
 # Keep the source repository’s filenames so each preview is replaceable in place.
@@ -165,11 +153,7 @@ def home(locale, t, prefix, docs, releases):
 
 ## {t['examples']}
 
-{t['exampleText']}
-
-{sample_links(t, prefix)} · [{ad_label} JSON]({prefix}rule_example/rule_ads.json)
-
-{t['exampleNote']}
+[{t['examples']}]({prefix}rule_example/all.json) · [{ad_label} JSON]({prefix}rule_example/rule_ads.json)
 
 {development}
 
@@ -192,46 +176,8 @@ def home(locale, t, prefix, docs, releases):
 """)
 
 
-def build_examples(base):
-    rules = []
-    for kind, title in KINDS.items():
-        fixture = f"{base}/fixtures/{kind}"
-        rule = {
-            "id": f"talemix-guide-{kind}", "name": f"TaleMix Demo · {title}",
-            "author": "TaleMix", "host": base, "contentType": kind,
-            "enabled": True, "enableSearch": True,
-            "searchUrl": f"{fixture}/catalog.html?q=$keyword",
-            "searchList": ".entry", "searchName": "a@text", "searchResult": "a@href",
-            "enableDiscover": True,
-            "discoverUrl": f"Demo::All::{fixture}/catalog.html",
-            "discoverList": ".entry", "discoverName": "a@text", "discoverResult": "a@href",
-            "chapterList": ".chapter", "chapterName": "a@text", "chapterResult": "a@href",
-            "contentItems": {
-                "novel": "article@text", "manga": "article img@src",
-                "video": "video@src", "audio": "audio@src",
-            }[kind],
-        }
-        rules.append(rule)
-        write_json(ROOT / "rule_example" / f"{kind}.json", rule)
-        fixture_dir = ROOT / "fixtures" / kind
-        html_prefix = f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{title}</title></head><body>'
-        write(fixture_dir / "catalog.html", html_prefix + f'<main class="entry"><a href="{escape(fixture)}/detail.html">{title}</a></main></body></html>\n')
-        write(fixture_dir / "detail.html", html_prefix + f'<main class="chapter"><a href="{escape(fixture)}/chapter.html">Part 1</a></main></body></html>\n')
-        content = {
-            "novel": "<article>A lantern waited on the empty station platform. At sunrise, its keeper returned with a letter.</article>",
-            "manga": f'<article><img src="{escape(base)}/fixtures/media/paper-moon.png" alt="Paper Moon demo page"></article>',
-            "video": f'<video src="{escape(base)}/fixtures/media/color-bars.mp4" controls></video>',
-            "audio": f'<audio src="{escape(base)}/fixtures/media/studio-tone.wav" controls></audio>',
-        }[kind]
-        write(fixture_dir / "chapter.html", html_prefix + content + "</body></html>\n")
-    write_json(ROOT / "rule_example" / "all.json", rules)
-
-
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--base-url", default="http://127.0.0.1:8000", help="Base URL serving the demo fixtures")
-    args = parser.parse_args()
-    base = validate_url(args.base_url)
+    argparse.ArgumentParser(description=__doc__).parse_args()
     releases = read_json(ROOT / "releases.json")
     if set(releases) != {'Android', 'iOS'}:
         raise ValueError('Expected Android and iOS entries in releases.json')
@@ -255,7 +201,6 @@ def main():
         if locale == "en":
             root_home = home(locale, messages, "", "docs/", releases)
             write(ROOT / "README.md", root_home + "\n[Maintainer notes](MAINTAINING.md)\n")
-    build_examples(base)
 
 
 if __name__ == "__main__":

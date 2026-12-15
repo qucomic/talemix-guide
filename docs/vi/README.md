@@ -77,11 +77,7 @@ Tỉ lệ ảnh đã đề nghị là 5:7 cho phân loại và 1:1 cho chi tiế
 
 ## Ví dụ
 
-Tải về gói hoặc tập tin JSON cá nhân và nhập nó từ bộ quản lý quy tắc. Những ví dụ này dùng nội dung bản mẫu gốc với kết quả tìm kiếm cố định, để bạn có thể kiểm tra dòng chảy đầy đủ mà không cần tài khoản.
-
-[Cả bốn ví dụ](../../rule_example/all.json) · [Tiểu thuyết](../../rule_example/novel.json) · [Manga](../../rule_example/manga.json) · [Video](../../rule_example/video.json) · [Âm thanh](../../rule_example/audio.json) · [Tác giả các trường quảng cáo JSON](../../rule_example/rule_ads.json)
-
-Các quy tắc đã bó nhắm vào máy phục vụ chứng minh cục bộ. Khi tổ chức nơi Mạng này, hãy đặt địa chỉ URL chung vào lúc xây dựng để tạo tập tin nhập khẩu chỉ tới các thiết bị cố định người chủ.
+[Ví dụ](../../rule_example/all.json) · [Tác giả các trường quảng cáo JSON](../../rule_example/rule_ads.json)
 
 ## Quá trình phát triển quy tắc
 

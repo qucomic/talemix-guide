@@ -14,9 +14,6 @@
   "gettingStartedText": "Abrir Descubrir buscar fuentes habilitadas, o utilizar Buscar encontrar un título. Abrir ajustes para cambiar el idioma de la interfaz o gestionar reglas y suscripciones.",
   "authorTitle": "Escribir una regla",
   "authorText": "El guía camina a través de una regla desde su primera solicitud al contenido mostrado en el lector o jugador. Pruebe el paquete de ejemplo para ver cómo encajan los campos juntos.",
-  "exampleText": "Descargue el paquete o un archivo JSON individual e importe de la gestión Regla. Estos ejemplos utilizan el contenido demo original con un resultado de búsqueda fijo, para que pueda inspeccionar el flujo completo sin una cuenta.",
-  "exampleNote": "Las reglas agrupadas apuntan al servidor demo local. Al hospedar este sitio, establecer la URL de base pública en tiempo de construcción para generar archivos de importación que apuntan a sus accesorios hospedados.",
-  "allExamples": "Todos los cuatro ejemplos",
   "novel": "Novelas",
   "manga": "Manga",
   "video": "Videos",
@@ -57,6 +54,5 @@
   "troubleshooting2": "Para resultados vacíos, compruebe si el servidor devolvió una página de inicio de sesión, una página de error o un formato de respuesta diferente. Un estado de HTTP exitoso no garantiza la respuesta contiene contenido.",
   "troubleshooting3": "Al compartir un informe de fallos, incluye la versión de aplicación, el tipo de contenido, la etapa fallida, y una regla mínima o respuesta redactada. Eliminar direcciones y credenciales privadas.",
   "codeCaption": "Ejemplo de sintaxis",
-  "sampleTitle": "Ejemplos para descargar",
-  "sampleIntro": "Estas reglas de muestra utilizan selectores CSS y accesorios HTML simples. Lea el JSON para cada tipo de contenido, o importar el paquete combinado."
+  "sampleTitle": "Ejemplos para descargar"
 }
