@@ -10,7 +10,7 @@ TaleMix에서 소설과 만화를 읽고, 동영상을 보고, 오디오를 들�
 
 기기에 대한 사용 가능한 릴리스를 선택하십시오. 규칙을 가져 오거나 콘텐츠 소스를 추가하기 위해 구독하십시오.
 
-- **Android** — 다운로드 링크 준비 중
+- **Android** — [다운로드 작업](https://github.com/qucomic/talemix-guide/releases/latest/download/talemix.apk)
 - **iOS** — 다운로드 링크 준비 중
 
 ### Runtime 요구

@@ -10,7 +10,7 @@ Baca novel dan manga. perhatikan video. Dengarkan audio. TaleMix membawa pengala
 
 Pilih rilis yang tersedia untuk perangkat Anda. Impor aturan atau langganan untuk menambah sumber konten.
 
-- **Android** — Pautan muat turun belum tersedia
+- **Android** — [Tugas unduhan](https://github.com/qucomic/talemix-guide/releases/latest/download/talemix.apk)
 - **iOS** — Pautan muat turun belum tersedia
 
 ### Keperluan waktu kekukudusan

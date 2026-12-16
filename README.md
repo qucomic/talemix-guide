@@ -10,7 +10,7 @@ Read novels and manga. Watch videos. Listen to audio. TaleMix brings these exper
 
 Choose an available release for your device. Import a rule or subscription to add content sources.
 
-- **Android** — Download link pending
+- **Android** — [Download](https://github.com/qucomic/talemix-guide/releases/latest/download/talemix.apk)
 - **iOS** — Download link pending
 
 ### Runtime requirements

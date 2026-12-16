@@ -10,7 +10,7 @@ Hãy đọc tiểu thuyết và truyện Manga, xem video, nghe âm thanh, kể 
 
 Hãy chọn một bản phát hành sẵn sàng cho thiết bị của bạn. Hãy nhập một quy tắc, hoặc đăng ký thêm các nguồn nội dung.
 
-- **Android** — Chưa có liên kết tải xuống
+- **Android** — [Công việc tải về](https://github.com/qucomic/talemix-guide/releases/latest/download/talemix.apk)
 - **iOS** — Chưa có liên kết tải xuống
 
 ### Thời gian chạy

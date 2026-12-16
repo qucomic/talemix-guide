@@ -10,7 +10,7 @@
 
 按裝置選擇可用的安裝包或商店入口。安裝後，可以匯入規則或訂閱新增內容來源。
 
-- **Android** — 下載地址待發布
+- **Android** — [下載任務](https://github.com/qucomic/talemix-guide/releases/latest/download/talemix.apk)
 - **iOS** — 下載地址待發布
 
 ### 執行要求

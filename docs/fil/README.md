@@ -10,7 +10,7 @@ Basahin ang mga nobela at Manga, manood ng mga video.
 
 Pumili ng magagamit na release para sa iyong gadyet.
 
-- **Android** — Wala pang link ng download
+- **Android** — [Ibaba ang trabaho](https://github.com/qucomic/talemix-guide/releases/latest/download/talemix.apk)
 - **iOS** — Wala pang link ng download
 
 ### Mga kahilingan sa Runtime

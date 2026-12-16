@@ -10,7 +10,7 @@ Leia romances e mangá. Assista vídeos. Ouça áudio. TaleMix reúne essas expe
 
 Escolha uma versão disponível para o seu dispositivo. Importar uma regra ou assinatura para adicionar fontes de conteúdo.
 
-- **Android** — Link de download pendente
+- **Android** — [Download](https://github.com/qucomic/talemix-guide/releases/latest/download/talemix.apk)
 - **iOS** — Link de download pendente
 
 ### Requisitos em matéria de tempo de execução

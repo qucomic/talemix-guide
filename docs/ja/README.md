@@ -10,7 +10,7 @@
 
 デバイスの利用可能なリリースを選択します。 ルールまたはサブスクリプションをインポートして、コンテンツソースを追加します。
 
-- **Android** — ダウンロードリンクは準備中
+- **Android** — [ダウンロードタスク](https://github.com/qucomic/talemix-guide/releases/latest/download/talemix.apk)
 - **iOS** — ダウンロードリンクは準備中
 
 ### ランタイムの要件

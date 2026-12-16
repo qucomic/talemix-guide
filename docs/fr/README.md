@@ -10,7 +10,7 @@ Lire des romans et des manga. Regarder des vidéos. Écouter l'audio. TaleMix ra
 
 Choisissez une version disponible pour votre appareil. Importez une règle ou un abonnement pour ajouter des sources de contenu.
 
-- **Android** — Lien de téléchargement à venir
+- **Android** — [Télécharger la tâche](https://github.com/qucomic/talemix-guide/releases/latest/download/talemix.apk)
 - **iOS** — Lien de téléchargement à venir
 
 ### Exigences relatives aux durées d'exécution
